@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Artem 👋
+### Frontend Developer
 
-<!--
-**temwin/temwin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## About me
+Frontend developer who enjoys understanding how systems work under the hood.
+I like analyzing problems, building clear logic and writing clean, predictable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Recently completed the Frontend Developer course at Yandex Practicum and continue improving my JavaScript and React skills.
+
+⭐ Open to projects and junior frontend opportunities
+
+---
+
+## Tech Stack
+JavaScript (ES6+) • TypeScript • React • HTML • CSS
+Vite • Git • GitHub • Figma • DevTools
+
+---
+
+## Contact
+Telegram: https://t.me/temwin
+Email: temwin@yandex.ru
